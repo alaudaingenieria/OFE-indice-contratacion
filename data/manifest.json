@@ -1288,6 +1288,39 @@
    "generado": "2026-11-20"
   },
   {
+   "fichero": "adjudicaciones_menores_202611_p01.parquet",
+   "tipo": "adjudicaciones",
+   "fuente": "menores",
+   "periodo": "202611",
+   "parte": 1,
+   "filas": 48607,
+   "bytes": 1506011,
+   "sha256": "9bf9645e3b7f4be5c52692d0fcd53c1aab180f662b89f5ceb4ae484ae6e9453e",
+   "generado": "2026-12-05"
+  },
+  {
+   "fichero": "documentos_menores_202611_p01.parquet",
+   "tipo": "documentos",
+   "fuente": "menores",
+   "periodo": "202611",
+   "parte": 1,
+   "filas": 48235,
+   "bytes": 1040553,
+   "sha256": "b882ecaf71f3943197a06d8e487614fa2f0f2a7e4f51b82d1fc7122da4c1283d",
+   "generado": "2026-12-05"
+  },
+  {
+   "fichero": "licitaciones_menores_202611_p01.parquet",
+   "tipo": "licitaciones",
+   "fuente": "menores",
+   "periodo": "202611",
+   "parte": 1,
+   "filas": 48235,
+   "bytes": 3608572,
+   "sha256": "12f135d98d7580a61a71bf902c43ab720b0b165d3d9575f5403fe9d3f6a18f2b",
+   "generado": "2026-12-05"
+  },
+  {
    "fichero": "adjudicaciones_perfiles_2012_p01.parquet",
    "tipo": "adjudicaciones",
    "fuente": "perfiles",
@@ -2135,5 +2168,5 @@
    "generado": "2026-11-20"
   }
  ],
- "generado": "2026-12-05T01:40:33"
+ "generado": "2026-12-05T01:40:50"
 }
