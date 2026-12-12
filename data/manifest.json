@@ -2166,7 +2166,40 @@
    "bytes": 4353870,
    "sha256": "1f580d3f7d3ec394e0a7cfc85341dcd338972d24d18c801ac720bf186ddeeb66",
    "generado": "2026-11-20"
+  },
+  {
+   "fichero": "adjudicaciones_perfiles_202611_p01.parquet",
+   "tipo": "adjudicaciones",
+   "fuente": "perfiles",
+   "periodo": "202611",
+   "parte": 1,
+   "filas": 34927,
+   "bytes": 1620129,
+   "sha256": "9a84b8dde870c2ed43db251ee5c5c6a2bf2fc83c2f849aec5333d36a653454c8",
+   "generado": "2026-12-12"
+  },
+  {
+   "fichero": "documentos_perfiles_202611_p01.parquet",
+   "tipo": "documentos",
+   "fuente": "perfiles",
+   "periodo": "202611",
+   "parte": 1,
+   "filas": 39375,
+   "bytes": 19013565,
+   "sha256": "f543596c2da885ad61caec0f50d400d1c32ee9de040921874850e833f3effaa9",
+   "generado": "2026-12-12"
+  },
+  {
+   "fichero": "licitaciones_perfiles_202611_p01.parquet",
+   "tipo": "licitaciones",
+   "fuente": "perfiles",
+   "periodo": "202611",
+   "parte": 1,
+   "filas": 39375,
+   "bytes": 4282907,
+   "sha256": "2773037da7f13e8e4a8ccfcd97217eea967cfb3bef2dc303ace85aaa9114b066",
+   "generado": "2026-12-12"
   }
  ],
- "generado": "2026-12-05T01:40:50"
+ "generado": "2026-12-12T01:49:22"
 }
